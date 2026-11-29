@@ -1,6 +1,6 @@
 {
-  "for_date": "2026-11-28",
-  "generated_at": "2026-11-28T04:44:08+00:00",
+  "for_date": "2026-11-29",
+  "generated_at": "2026-11-29T03:44:46+00:00",
   "selection_window_days": 21,
   "new_today_count": 0,
   "source_count": 7,
@@ -9,7 +9,7 @@
   "llm_failed": 0,
   "topics": [
     {
-      "id": "1e3b335343ea7fb8",
+      "id": "4895d9a931f39074",
       "record_id": "e07fedf840f05ba0",
       "title": "【译题待核】Helping robots fit into the human workplace",
       "category": "全球科技产业",
@@ -17,7 +17,7 @@
       "source_title": "Helping robots fit into the human workplace",
       "published_at": "2026-11-13",
       "source_url": "https://news.mit.edu/2026/helping-robots-fit-into-human-workplace-1113",
-      "generated_at": "2026-11-28T04:44:08+00:00",
+      "generated_at": "2026-11-29T03:44:46+00:00",
       "mode": "英文原文线索／待事实复核",
       "review_required": true,
       "ready_to_publish": false,
@@ -60,10 +60,10 @@
         }
       ],
       "editor_note": "每页的事实、数字、时间和图片授权都需人工审核；未核对的行业影响不得作为既定结论。",
-      "age_days": 15
+      "age_days": 16
     },
     {
-      "id": "ef0ce1bd378f2f05",
+      "id": "4a9d83faab37a3e6",
       "record_id": "f2b130fea883df69",
       "title": "【译题待核】AI-assisted learning platform helps robots reason beyond literal comma…",
       "category": "全球科技产业",
@@ -71,7 +71,7 @@
       "source_title": "AI-assisted learning platform helps robots reason beyond literal commands",
       "published_at": "2026-11-09",
       "source_url": "https://news.mit.edu/2026/ai-assisted-learning-platform-helps-robots-reason-beyond-literal-commands-1109",
-      "generated_at": "2026-11-28T04:44:08+00:00",
+      "generated_at": "2026-11-29T03:44:46+00:00",
       "mode": "英文原文线索／待事实复核",
       "review_required": true,
       "ready_to_publish": false,
@@ -114,10 +114,10 @@
         }
       ],
       "editor_note": "每页的事实、数字、时间和图片授权都需人工审核；未核对的行业影响不得作为既定结论。",
-      "age_days": 19
+      "age_days": 20
     },
     {
-      "id": "e4c94eca051b1b7f",
+      "id": "af1505824c10a4b4",
       "record_id": "3e200d1afac1b497",
       "title": "【译题待核】What if excess renewable energy could power new industrial processes?",
       "category": "全球科技产业",
@@ -125,7 +125,7 @@
       "source_title": "What if excess renewable energy could power new industrial processes?",
       "published_at": "2026-11-24",
       "source_url": "https://news.mit.edu/2026/excess-renewable-energy-could-power-new-industrial-processes-1124",
-      "generated_at": "2026-11-28T04:44:08+00:00",
+      "generated_at": "2026-11-29T03:44:46+00:00",
       "mode": "英文原文线索／待事实复核",
       "review_required": true,
       "ready_to_publish": false,
@@ -168,10 +168,10 @@
         }
       ],
       "editor_note": "每页的事实、数字、时间和图片授权都需人工审核；未核对的行业影响不得作为既定结论。",
-      "age_days": 4
+      "age_days": 5
     },
     {
-      "id": "ef5f2afcf7ef85e6",
+      "id": "a2a9e1f61d4fcb13",
       "record_id": "f4d5cc76792a20c6",
       "title": "【译题待核】This featherweight, flying robot carries its own sensors and computers",
       "category": "全球科技产业",
@@ -179,7 +179,7 @@
       "source_title": "This featherweight, flying robot carries its own sensors and computers",
       "published_at": "2026-11-18",
       "source_url": "https://news.mit.edu/2026/featherweight-flying-robot-carries-its-own-sensors-and-computers-1118",
-      "generated_at": "2026-11-28T04:44:08+00:00",
+      "generated_at": "2026-11-29T03:44:46+00:00",
       "mode": "英文原文线索／待事实复核",
       "review_required": true,
       "ready_to_publish": false,
@@ -222,10 +222,10 @@
         }
       ],
       "editor_note": "每页的事实、数字、时间和图片授权都需人工审核；未核对的行业影响不得作为既定结论。",
-      "age_days": 10
+      "age_days": 11
     },
     {
-      "id": "8ff9e47e4706e58a",
+      "id": "f1ce46dc5f64fbe9",
       "record_id": "2694e6420d78e5e9",
       "title": "【译题待核】2026/11/17 TSMC 2026 Supply Chain Management Forum Presents Awards to …",
       "category": "全球科技产业",
@@ -233,7 +233,7 @@
       "source_title": "2026/11/17 TSMC 2026 Supply Chain Management Forum Presents Awards to Outstanding Suppliers",
       "published_at": "2026-11-17",
       "source_url": "https://pr.tsmc.com/english/news/3355",
-      "generated_at": "2026-11-28T04:44:08+00:00",
+      "generated_at": "2026-11-29T03:44:46+00:00",
       "mode": "英文原文线索／待事实复核",
       "review_required": true,
       "ready_to_publish": false,
@@ -276,10 +276,10 @@
         }
       ],
       "editor_note": "每页的事实、数字、时间和图片授权都需人工审核；未核对的行业影响不得作为既定结论。",
-      "age_days": 11
+      "age_days": 12
     },
     {
-      "id": "bcb4db308799b43d",
+      "id": "64c7af0a80dd2c7b",
       "record_id": "8e1c2c63344be365",
       "title": "【译题待核】2026/11/10 TSMC Board of Directors Meeting Resolutions",
       "category": "全球科技产业",
@@ -287,7 +287,7 @@
       "source_title": "2026/11/10 TSMC Board of Directors Meeting Resolutions",
       "published_at": "2026-11-10",
       "source_url": "https://pr.tsmc.com/english/news/3352",
-      "generated_at": "2026-11-28T04:44:08+00:00",
+      "generated_at": "2026-11-29T03:44:46+00:00",
       "mode": "英文原文线索／待事实复核",
       "review_required": true,
       "ready_to_publish": false,
@@ -330,10 +330,10 @@
         }
       ],
       "editor_note": "每页的事实、数字、时间和图片授权都需人工审核；未核对的行业影响不得作为既定结论。",
-      "age_days": 18
+      "age_days": 19
     },
     {
-      "id": "cc8d5d19f93b5011",
+      "id": "6f5dfd14795c539a",
       "record_id": "42350136e5a983a8",
       "title": "【译题待核】2026/11/10 TSMC October 2026 Revenue Report",
       "category": "全球科技产业",
@@ -341,7 +341,7 @@
       "source_title": "2026/11/10 TSMC October 2026 Revenue Report",
       "published_at": "2026-11-10",
       "source_url": "https://pr.tsmc.com/english/news/3349",
-      "generated_at": "2026-11-28T04:44:08+00:00",
+      "generated_at": "2026-11-29T03:44:46+00:00",
       "mode": "英文原文线索／待事实复核",
       "review_required": true,
       "ready_to_publish": false,
@@ -384,7 +384,7 @@
         }
       ],
       "editor_note": "每页的事实、数字、时间和图片授权都需人工审核；未核对的行业影响不得作为既定结论。",
-      "age_days": 18
+      "age_days": 19
     }
   ],
   "notice": "每日自动刷新候选。无新信息时显示近21日资料，不标为今日新发；文案全部需要人工核实后才能发布。"
