@@ -1,5 +1,5 @@
 {
-  "attempted_at": "2026-11-29T03:44:46+00:00",
+  "attempted_at": "2026-11-30T04:14:32+00:00",
   "timezone": "Asia/Singapore",
   "new_records": 0,
   "record_count": 150,
@@ -30,7 +30,7 @@
       "source": "ICSG",
       "state": "failed",
       "count": 0,
-      "message": "页面未识别出符合主题的条目（可能已改版）"
+      "message": "HTTPSConnectionPool(host='icsg.org', port=443): Read timed out. (read timeout=22)"
     },
     {
       "name": "必和必拓（BHP）",
