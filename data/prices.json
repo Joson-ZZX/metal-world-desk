@@ -2,58 +2,10 @@
   "frequency": "月度",
   "source_url": "https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Historical-Data-Monthly.xlsx",
   "source_name": "世界银行 Pink Sheet",
-  "retrieved_at": "2026-12-02T18:14:04+00:00",
-  "last_period": "2026-10",
+  "retrieved_at": "2026-12-03T22:07:33+00:00",
+  "last_period": "2026-11",
   "not_realtime": true,
   "series": [
-    {
-      "metal": "铜",
-      "month": "2025-05",
-      "value": 9533.0,
-      "unit": "($/mt)",
-      "source": "World Bank Pink Sheet",
-      "source_url": "https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Historical-Data-Monthly.xlsx"
-    },
-    {
-      "metal": "铝",
-      "month": "2025-05",
-      "value": 2449.0,
-      "unit": "($/mt)",
-      "source": "World Bank Pink Sheet",
-      "source_url": "https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Historical-Data-Monthly.xlsx"
-    },
-    {
-      "metal": "镍",
-      "month": "2025-05",
-      "value": 15346.0,
-      "unit": "($/mt)",
-      "source": "World Bank Pink Sheet",
-      "source_url": "https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Historical-Data-Monthly.xlsx"
-    },
-    {
-      "metal": "锌",
-      "month": "2025-05",
-      "value": 2644.0,
-      "unit": "($/mt)",
-      "source": "World Bank Pink Sheet",
-      "source_url": "https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Historical-Data-Monthly.xlsx"
-    },
-    {
-      "metal": "锡",
-      "month": "2025-05",
-      "value": 31981.0,
-      "unit": "($/mt)",
-      "source": "World Bank Pink Sheet",
-      "source_url": "https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Historical-Data-Monthly.xlsx"
-    },
-    {
-      "metal": "铅",
-      "month": "2025-05",
-      "value": 1958.0,
-      "unit": "($/mt)",
-      "source": "World Bank Pink Sheet",
-      "source_url": "https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Historical-Data-Monthly.xlsx"
-    },
     {
       "metal": "铜",
       "month": "2025-06",
@@ -866,6 +818,54 @@
       "metal": "铅",
       "month": "2026-10",
       "value": 1860.0,
+      "unit": "($/mt)",
+      "source": "World Bank Pink Sheet",
+      "source_url": "https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Historical-Data-Monthly.xlsx"
+    },
+    {
+      "metal": "铜",
+      "month": "2026-11",
+      "value": 13109.0,
+      "unit": "($/mt)",
+      "source": "World Bank Pink Sheet",
+      "source_url": "https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Historical-Data-Monthly.xlsx"
+    },
+    {
+      "metal": "铝",
+      "month": "2026-11",
+      "value": 3093.0,
+      "unit": "($/mt)",
+      "source": "World Bank Pink Sheet",
+      "source_url": "https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Historical-Data-Monthly.xlsx"
+    },
+    {
+      "metal": "镍",
+      "month": "2026-11",
+      "value": 15646.0,
+      "unit": "($/mt)",
+      "source": "World Bank Pink Sheet",
+      "source_url": "https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Historical-Data-Monthly.xlsx"
+    },
+    {
+      "metal": "锌",
+      "month": "2026-11",
+      "value": 3735.0,
+      "unit": "($/mt)",
+      "source": "World Bank Pink Sheet",
+      "source_url": "https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Historical-Data-Monthly.xlsx"
+    },
+    {
+      "metal": "锡",
+      "month": "2026-11",
+      "value": 44151.0,
+      "unit": "($/mt)",
+      "source": "World Bank Pink Sheet",
+      "source_url": "https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Historical-Data-Monthly.xlsx"
+    },
+    {
+      "metal": "铅",
+      "month": "2026-11",
+      "value": 1837.0,
       "unit": "($/mt)",
       "source": "World Bank Pink Sheet",
       "source_url": "https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Historical-Data-Monthly.xlsx"

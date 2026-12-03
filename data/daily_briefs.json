@@ -1,6 +1,6 @@
 {
-  "for_date": "2026-12-03",
-  "generated_at": "2026-12-02T18:14:04+00:00",
+  "for_date": "2026-12-04",
+  "generated_at": "2026-12-03T22:07:33+00:00",
   "selection_window_days": 21,
   "new_today_count": 0,
   "source_count": 5,
@@ -9,7 +9,7 @@
   "llm_failed": 0,
   "topics": [
     {
-      "id": "887dc5b488829ed0",
+      "id": "08bf74c574677f4d",
       "record_id": "1fa1935d31dccbd0",
       "title": "【译题待核】A new form of memory helps robots learn complex skills",
       "category": "全球科技产业",
@@ -17,7 +17,7 @@
       "source_title": "A new form of memory helps robots learn complex skills",
       "published_at": "2026-12-01",
       "source_url": "https://news.mit.edu/2026/new-form-memory-helps-robots-learn-complex-skills-1201",
-      "generated_at": "2026-12-02T18:14:04+00:00",
+      "generated_at": "2026-12-03T22:07:33+00:00",
       "mode": "英文原文线索／待事实复核",
       "review_required": true,
       "ready_to_publish": false,
@@ -60,10 +60,10 @@
         }
       ],
       "editor_note": "每页的事实、数字、时间和图片授权都需人工审核；未核对的行业影响不得作为既定结论。",
-      "age_days": 2
+      "age_days": 3
     },
     {
-      "id": "f08b2a2428c4e1f9",
+      "id": "78cd9520eab47848",
       "record_id": "e07fedf840f05ba0",
       "title": "【译题待核】Helping robots fit into the human workplace",
       "category": "全球科技产业",
@@ -71,7 +71,7 @@
       "source_title": "Helping robots fit into the human workplace",
       "published_at": "2026-11-13",
       "source_url": "https://news.mit.edu/2026/helping-robots-fit-into-human-workplace-1113",
-      "generated_at": "2026-12-02T18:14:04+00:00",
+      "generated_at": "2026-12-03T22:07:33+00:00",
       "mode": "英文原文线索／待事实复核",
       "review_required": true,
       "ready_to_publish": false,
@@ -114,10 +114,10 @@
         }
       ],
       "editor_note": "每页的事实、数字、时间和图片授权都需人工审核；未核对的行业影响不得作为既定结论。",
-      "age_days": 20
+      "age_days": 21
     },
     {
-      "id": "27b028791fc32ebe",
+      "id": "728e671aa587a17c",
       "record_id": "3e200d1afac1b497",
       "title": "【译题待核】What if excess renewable energy could power new industrial processes?",
       "category": "全球科技产业",
@@ -125,7 +125,7 @@
       "source_title": "What if excess renewable energy could power new industrial processes?",
       "published_at": "2026-11-24",
       "source_url": "https://news.mit.edu/2026/excess-renewable-energy-could-power-new-industrial-processes-1124",
-      "generated_at": "2026-12-02T18:14:04+00:00",
+      "generated_at": "2026-12-03T22:07:33+00:00",
       "mode": "英文原文线索／待事实复核",
       "review_required": true,
       "ready_to_publish": false,
@@ -168,10 +168,10 @@
         }
       ],
       "editor_note": "每页的事实、数字、时间和图片授权都需人工审核；未核对的行业影响不得作为既定结论。",
-      "age_days": 9
+      "age_days": 10
     },
     {
-      "id": "7792ae44b041126c",
+      "id": "18b1f5bf01f0ad98",
       "record_id": "f4d5cc76792a20c6",
       "title": "【译题待核】This featherweight, flying robot carries its own sensors and computers",
       "category": "全球科技产业",
@@ -179,7 +179,7 @@
       "source_title": "This featherweight, flying robot carries its own sensors and computers",
       "published_at": "2026-11-18",
       "source_url": "https://news.mit.edu/2026/featherweight-flying-robot-carries-its-own-sensors-and-computers-1118",
-      "generated_at": "2026-12-02T18:14:04+00:00",
+      "generated_at": "2026-12-03T22:07:33+00:00",
       "mode": "英文原文线索／待事实复核",
       "review_required": true,
       "ready_to_publish": false,
@@ -222,10 +222,10 @@
         }
       ],
       "editor_note": "每页的事实、数字、时间和图片授权都需人工审核；未核对的行业影响不得作为既定结论。",
-      "age_days": 15
+      "age_days": 16
     },
     {
-      "id": "504f75fc688fcc5b",
+      "id": "a0a654d4223922a9",
       "record_id": "2694e6420d78e5e9",
       "title": "【译题待核】2026/11/17 TSMC 2026 Supply Chain Management Forum Presents Awards to …",
       "category": "全球科技产业",
@@ -233,7 +233,7 @@
       "source_title": "2026/11/17 TSMC 2026 Supply Chain Management Forum Presents Awards to Outstanding Suppliers",
       "published_at": "2026-11-17",
       "source_url": "https://pr.tsmc.com/english/news/3355",
-      "generated_at": "2026-12-02T18:14:04+00:00",
+      "generated_at": "2026-12-03T22:07:33+00:00",
       "mode": "英文原文线索／待事实复核",
       "review_required": true,
       "ready_to_publish": false,
@@ -276,7 +276,7 @@
         }
       ],
       "editor_note": "每页的事实、数字、时间和图片授权都需人工审核；未核对的行业影响不得作为既定结论。",
-      "age_days": 16
+      "age_days": 17
     }
   ],
   "notice": "每日自动刷新候选。无新信息时显示近21日资料，不标为今日新发；文案全部需要人工核实后才能发布。"
