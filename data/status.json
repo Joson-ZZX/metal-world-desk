@@ -1,8 +1,8 @@
 {
-  "attempted_at": "2026-12-03T22:07:33+00:00",
+  "attempted_at": "2026-12-04T11:32:59+00:00",
   "timezone": "Asia/Singapore",
   "new_records": 1,
-  "record_count": 155,
+  "record_count": 156,
   "sources": [
     {
       "name": "国际能源署（IEA）报告",
@@ -21,9 +21,9 @@
     {
       "name": "美国地调局（USGS）",
       "source": "USGS",
-      "state": "failed",
-      "count": 0,
-      "message": "HTTPSConnectionPool(host='www.usgs.gov', port=443): Read timed out. (read timeout=22)"
+      "state": "success",
+      "count": 6,
+      "message": "成功获取公开标题和来源链接"
     },
     {
       "name": "国际铜研究组（ICSG）",
