@@ -1,15 +1,15 @@
 {
-  "for_date": "2026-12-04",
-  "generated_at": "2026-12-04T11:32:59+00:00",
+  "for_date": "2026-12-05",
+  "generated_at": "2026-12-05T04:22:26+00:00",
   "selection_window_days": 21,
   "new_today_count": 0,
-  "source_count": 5,
+  "source_count": 4,
   "llm_enabled": false,
   "llm_success": 0,
   "llm_failed": 0,
   "topics": [
     {
-      "id": "08bf74c574677f4d",
+      "id": "0f2f9750627cee32",
       "record_id": "1fa1935d31dccbd0",
       "title": "【译题待核】A new form of memory helps robots learn complex skills",
       "category": "全球科技产业",
@@ -17,7 +17,7 @@
       "source_title": "A new form of memory helps robots learn complex skills",
       "published_at": "2026-12-01",
       "source_url": "https://news.mit.edu/2026/new-form-memory-helps-robots-learn-complex-skills-1201",
-      "generated_at": "2026-12-04T11:32:59+00:00",
+      "generated_at": "2026-12-05T04:22:26+00:00",
       "mode": "英文原文线索／待事实复核",
       "review_required": true,
       "ready_to_publish": false,
@@ -60,64 +60,10 @@
         }
       ],
       "editor_note": "每页的事实、数字、时间和图片授权都需人工审核；未核对的行业影响不得作为既定结论。",
-      "age_days": 3
+      "age_days": 4
     },
     {
-      "id": "78cd9520eab47848",
-      "record_id": "e07fedf840f05ba0",
-      "title": "【译题待核】Helping robots fit into the human workplace",
-      "category": "全球科技产业",
-      "source": "MIT News",
-      "source_title": "Helping robots fit into the human workplace",
-      "published_at": "2026-11-13",
-      "source_url": "https://news.mit.edu/2026/helping-robots-fit-into-human-workplace-1113",
-      "generated_at": "2026-12-04T11:32:59+00:00",
-      "mode": "英文原文线索／待事实复核",
-      "review_required": true,
-      "ready_to_publish": false,
-      "source_reviewed": false,
-      "pages": [
-        {
-          "page": 1,
-          "title": "【译题待核】Helping robots fit into the human workplace",
-          "text": "全球科技产业最新动态｜MIT News · 2026-11-13",
-          "visual": "封面：主题主体图片＋短标题（素材须有使用授权）",
-          "source_url": "https://news.mit.edu/2026/helping-robots-fit-into-human-workplace-1113"
-        },
-        {
-          "page": 2,
-          "title": "这次发布了什么？",
-          "text": "MIT News于2026-11-13发布有关“【译题待核】Helping robots fit into the human workpl…”的信息。 目前仅取得原始标题，尚不能断言具体内容。",
-          "visual": "机构名称＋事件时间轴；不得把报告发布当成事件发生时间",
-          "source_url": "https://news.mit.edu/2026/helping-robots-fit-into-human-workplace-1113"
-        },
-        {
-          "page": 3,
-          "title": "原始信息与证据",
-          "text": "英文原文摘录（待译核）：Founded by Anthony Jules ’92, SM ’92 and Professor Emeritus Rodney Brooks, Robust AI’s robots are designed to collaborate with humans in factories and warehouses.",
-          "visual": "将原文中的重要数据画成对比图；无可靠数字则改用事实关系图",
-          "source_url": "https://news.mit.edu/2026/helping-robots-fit-into-human-workplace-1113"
-        },
-        {
-          "page": 4,
-          "title": "它与哪些产业有关？",
-          "text": "可从科技产业的技术发展、产业链变化或资源需求三个角度解释此事。此页属于编辑分析，发布前须用原文及第二资料源支持判断。",
-          "visual": "建议绘制产业链关系图或变化路径图，不虚构量化关系",
-          "source_url": "https://news.mit.edu/2026/helping-robots-fit-into-human-workplace-1113"
-        },
-        {
-          "page": 5,
-          "title": "可以得出什么结论？",
-          "text": "已知事实以MIT News原始信息为准。建议区分“已发生事项”“机构预测”和“创作者判断”，最后用一个具体问题引导讨论。",
-          "visual": "结论大字卡＋原文链接/发布日期/统计口径",
-          "source_url": "https://news.mit.edu/2026/helping-robots-fit-into-human-workplace-1113"
-        }
-      ],
-      "editor_note": "每页的事实、数字、时间和图片授权都需人工审核；未核对的行业影响不得作为既定结论。",
-      "age_days": 21
-    },
-    {
-      "id": "728e671aa587a17c",
+      "id": "9380dc3071f2adb4",
       "record_id": "3e200d1afac1b497",
       "title": "【译题待核】What if excess renewable energy could power new industrial processes?",
       "category": "全球科技产业",
@@ -125,7 +71,7 @@
       "source_title": "What if excess renewable energy could power new industrial processes?",
       "published_at": "2026-11-24",
       "source_url": "https://news.mit.edu/2026/excess-renewable-energy-could-power-new-industrial-processes-1124",
-      "generated_at": "2026-12-04T11:32:59+00:00",
+      "generated_at": "2026-12-05T04:22:26+00:00",
       "mode": "英文原文线索／待事实复核",
       "review_required": true,
       "ready_to_publish": false,
@@ -168,10 +114,10 @@
         }
       ],
       "editor_note": "每页的事实、数字、时间和图片授权都需人工审核；未核对的行业影响不得作为既定结论。",
-      "age_days": 10
+      "age_days": 11
     },
     {
-      "id": "18b1f5bf01f0ad98",
+      "id": "4f14eaed940ffaeb",
       "record_id": "f4d5cc76792a20c6",
       "title": "【译题待核】This featherweight, flying robot carries its own sensors and computers",
       "category": "全球科技产业",
@@ -179,7 +125,7 @@
       "source_title": "This featherweight, flying robot carries its own sensors and computers",
       "published_at": "2026-11-18",
       "source_url": "https://news.mit.edu/2026/featherweight-flying-robot-carries-its-own-sensors-and-computers-1118",
-      "generated_at": "2026-12-04T11:32:59+00:00",
+      "generated_at": "2026-12-05T04:22:26+00:00",
       "mode": "英文原文线索／待事实复核",
       "review_required": true,
       "ready_to_publish": false,
@@ -222,10 +168,10 @@
         }
       ],
       "editor_note": "每页的事实、数字、时间和图片授权都需人工审核；未核对的行业影响不得作为既定结论。",
-      "age_days": 16
+      "age_days": 17
     },
     {
-      "id": "a0a654d4223922a9",
+      "id": "93a0612e3d28d8d6",
       "record_id": "2694e6420d78e5e9",
       "title": "【译题待核】2026/11/17 TSMC 2026 Supply Chain Management Forum Presents Awards to …",
       "category": "全球科技产业",
@@ -233,7 +179,7 @@
       "source_title": "2026/11/17 TSMC 2026 Supply Chain Management Forum Presents Awards to Outstanding Suppliers",
       "published_at": "2026-11-17",
       "source_url": "https://pr.tsmc.com/english/news/3355",
-      "generated_at": "2026-12-04T11:32:59+00:00",
+      "generated_at": "2026-12-05T04:22:26+00:00",
       "mode": "英文原文线索／待事实复核",
       "review_required": true,
       "ready_to_publish": false,
@@ -276,7 +222,7 @@
         }
       ],
       "editor_note": "每页的事实、数字、时间和图片授权都需人工审核；未核对的行业影响不得作为既定结论。",
-      "age_days": 17
+      "age_days": 18
     }
   ],
   "notice": "每日自动刷新候选。无新信息时显示近21日资料，不标为今日新发；文案全部需要人工核实后才能发布。"
