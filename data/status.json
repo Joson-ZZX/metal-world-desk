@@ -1,8 +1,8 @@
 {
-  "attempted_at": "2026-12-08T08:12:14+00:00",
+  "attempted_at": "2026-12-09T07:41:33+00:00",
   "timezone": "Asia/Singapore",
-  "new_records": 1,
-  "record_count": 157,
+  "new_records": 2,
+  "record_count": 159,
   "sources": [
     {
       "name": "国际能源署（IEA）报告",
@@ -64,7 +64,7 @@
       "name": "MIT News · 新材料与工程",
       "source": "MIT News",
       "state": "success",
-      "count": 13,
+      "count": 12,
       "message": "成功获取公开标题和来源链接"
     },
     {
