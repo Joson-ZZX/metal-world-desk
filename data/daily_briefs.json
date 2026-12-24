@@ -1,6 +1,6 @@
 {
-  "for_date": "2026-12-23",
-  "generated_at": "2026-12-23T03:19:57+00:00",
+  "for_date": "2026-12-24",
+  "generated_at": "2026-12-24T03:14:59+00:00",
   "selection_window_days": 21,
   "new_today_count": 0,
   "source_count": 3,
@@ -9,7 +9,7 @@
   "llm_failed": 0,
   "topics": [
     {
-      "id": "f74148ab00a188e0",
+      "id": "140d3f61cefb271a",
       "record_id": "253530a76ce893de",
       "title": "【译题待核】MIT engineers use AI to reduce wear and tear in green hydrogen product…",
       "category": "全球科技产业",
@@ -17,7 +17,7 @@
       "source_title": "MIT engineers use AI to reduce wear and tear in green hydrogen production",
       "published_at": "2026-12-22",
       "source_url": "https://news.mit.edu/2026/mit-engineers-use-ai-reduce-wear-and-tear-green-hydrogen-production-1222",
-      "generated_at": "2026-12-23T03:19:57+00:00",
+      "generated_at": "2026-12-24T03:14:59+00:00",
       "mode": "英文原文线索／待事实复核",
       "review_required": true,
       "ready_to_publish": false,
@@ -60,10 +60,10 @@
         }
       ],
       "editor_note": "每页的事实、数字、时间和图片授权都需人工审核；未核对的行业影响不得作为既定结论。",
-      "age_days": 1
+      "age_days": 2
     },
     {
-      "id": "6ea4a76c28d29660",
+      "id": "662d26bfc5b52224",
       "record_id": "621111ac2c327d8c",
       "title": "【译题待核】2026/12/04 TSMC Celebrates Continued U.S. Expansion",
       "category": "全球科技产业",
@@ -71,7 +71,7 @@
       "source_title": "2026/12/04 TSMC Celebrates Continued U.S. Expansion",
       "published_at": "2026-12-04",
       "source_url": "https://pr.tsmc.com/english/news/3358",
-      "generated_at": "2026-12-23T03:19:57+00:00",
+      "generated_at": "2026-12-24T03:14:59+00:00",
       "mode": "英文原文线索／待事实复核",
       "review_required": true,
       "ready_to_publish": false,
@@ -114,10 +114,10 @@
         }
       ],
       "editor_note": "每页的事实、数字、时间和图片授权都需人工审核；未核对的行业影响不得作为既定结论。",
-      "age_days": 19
+      "age_days": 20
     },
     {
-      "id": "6085bd6535adce75",
+      "id": "718962361b1f03fc",
       "record_id": "d65e596e111d5a57",
       "title": "【译题待核】2026/12/10 TSMC November 2026 Revenue Report",
       "category": "全球科技产业",
@@ -125,7 +125,7 @@
       "source_title": "2026/12/10 TSMC November 2026 Revenue Report",
       "published_at": "2026-12-10",
       "source_url": "https://pr.tsmc.com/english/news/3361",
-      "generated_at": "2026-12-23T03:19:57+00:00",
+      "generated_at": "2026-12-24T03:14:59+00:00",
       "mode": "英文原文线索／待事实复核",
       "review_required": true,
       "ready_to_publish": false,
@@ -168,7 +168,7 @@
         }
       ],
       "editor_note": "每页的事实、数字、时间和图片授权都需人工审核；未核对的行业影响不得作为既定结论。",
-      "age_days": 13
+      "age_days": 14
     }
   ],
   "notice": "每日自动刷新候选。无新信息时显示近21日资料，不标为今日新发；文案全部需要人工核实后才能发布。"
