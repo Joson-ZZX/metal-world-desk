@@ -1,5 +1,5 @@
 {
-  "attempted_at": "2026-12-24T03:14:59+00:00",
+  "attempted_at": "2026-12-25T03:07:26+00:00",
   "timezone": "Asia/Singapore",
   "new_records": 0,
   "record_count": 171,
@@ -30,7 +30,7 @@
       "source": "ICSG",
       "state": "failed",
       "count": 0,
-      "message": "HTTPSConnectionPool(host='icsg.org', port=443): Read timed out. (read timeout=22)"
+      "message": "页面未识别出符合主题的条目（可能已改版）"
     },
     {
       "name": "必和必拓（BHP）",
@@ -50,7 +50,7 @@
       "name": "MIT News · 人工智能研究",
       "source": "MIT News",
       "state": "success",
-      "count": 40,
+      "count": 39,
       "message": "成功获取公开标题和来源链接"
     },
     {
