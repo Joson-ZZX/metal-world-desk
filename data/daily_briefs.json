@@ -1,6 +1,6 @@
 {
-  "for_date": "2026-12-29",
-  "generated_at": "2026-12-29T04:39:03+00:00",
+  "for_date": "2026-12-30",
+  "generated_at": "2026-12-30T03:31:56+00:00",
   "selection_window_days": 21,
   "new_today_count": 0,
   "source_count": 2,
@@ -9,7 +9,7 @@
   "llm_failed": 0,
   "topics": [
     {
-      "id": "f213e497558e23e9",
+      "id": "2d4f1e46d2834cf3",
       "record_id": "253530a76ce893de",
       "title": "【译题待核】MIT engineers use AI to reduce wear and tear in green hydrogen product…",
       "category": "全球科技产业",
@@ -17,7 +17,7 @@
       "source_title": "MIT engineers use AI to reduce wear and tear in green hydrogen production",
       "published_at": "2026-12-22",
       "source_url": "https://news.mit.edu/2026/mit-engineers-use-ai-reduce-wear-and-tear-green-hydrogen-production-1222",
-      "generated_at": "2026-12-29T04:39:03+00:00",
+      "generated_at": "2026-12-30T03:31:56+00:00",
       "mode": "英文原文线索／待事实复核",
       "review_required": true,
       "ready_to_publish": false,
@@ -60,10 +60,10 @@
         }
       ],
       "editor_note": "每页的事实、数字、时间和图片授权都需人工审核；未核对的行业影响不得作为既定结论。",
-      "age_days": 7
+      "age_days": 8
     },
     {
-      "id": "bab413d7167f0ea2",
+      "id": "8a936cea9ad70a45",
       "record_id": "d65e596e111d5a57",
       "title": "【译题待核】2026/12/10 TSMC November 2026 Revenue Report",
       "category": "全球科技产业",
@@ -71,7 +71,7 @@
       "source_title": "2026/12/10 TSMC November 2026 Revenue Report",
       "published_at": "2026-12-10",
       "source_url": "https://pr.tsmc.com/english/news/3361",
-      "generated_at": "2026-12-29T04:39:03+00:00",
+      "generated_at": "2026-12-30T03:31:56+00:00",
       "mode": "英文原文线索／待事实复核",
       "review_required": true,
       "ready_to_publish": false,
@@ -114,7 +114,7 @@
         }
       ],
       "editor_note": "每页的事实、数字、时间和图片授权都需人工审核；未核对的行业影响不得作为既定结论。",
-      "age_days": 19
+      "age_days": 20
     }
   ],
   "notice": "每日自动刷新候选。无新信息时显示近21日资料，不标为今日新发；文案全部需要人工核实后才能发布。"
